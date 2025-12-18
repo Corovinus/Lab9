@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootSettings"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Настройки"
+        android:textSize="20sp"
+        android:gravity="center_horizontal"/>
+
+    <CheckBox
+        android:id="@+id/cbAllowNegative"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Разрешать отрицательные углы (если выключить — 0 и отрицательные запрещены)" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Стандарт тысячной (mil):"
+        android:paddingTop="12dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgMil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rb6000"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6000 на круг" />
+
+        <RadioButton
+            android:id="@+id/rb6400"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6400 на круг" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Сохранить" />
+</LinearLayout>
